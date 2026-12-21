@@ -51,9 +51,9 @@
               <path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
             </svg>
           </button>
-          <button type="button" title="Search" id="searchOpen" aria-label="Search">
+          <button type="button" title="$if(is_en)$Search$else$站内搜索$endif$" id="searchOpen" aria-label="$if(is_en)$Search$else$站内搜索$endif$">
             <svg width="12" height="12" viewBox="0 0 16 16" fill="none">
-              <title>search</title>
+              <title>$if(is_en)$Search$else$站内搜索$endif$</title>
               <circle cx="7" cy="7" r="4.2" stroke="currentColor" stroke-width="1.6" />
               <path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
             </svg>
@@ -107,8 +107,8 @@
           <div class="search-head-hint">Ctrl / ⌘ + K</div>
         </div>
 
-        <button type="button" title="Close Search" class="search-close" id="searchClose"
-          aria-label="Close search">Esc</button>
+        <button type="button" title="$if(is_en)$Close Search$else$关闭搜索$endif$" class="search-close" id="searchClose"
+          aria-label="$if(is_en)$Close search$else$关闭搜索$endif$">Esc</button>
       </div>
 
       <div class="search-input-row">
