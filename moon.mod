@@ -1,6 +1,6 @@
 name = "himeno/mopress"
 
-version = "0.5.2"
+version = "0.5.3"
 
 import {
   "moonbit-community/toml@0.4.4",
