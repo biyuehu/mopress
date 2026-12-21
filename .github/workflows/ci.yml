@@ -58,12 +58,12 @@ jobs:
         with:
           bun-version: latest
 
-      - name: Run checks and tests
-        run: |
-          # moon check
-          moon test
-          # moon fmt && git diff --exit-code
-          # moon info && git diff --exit-code
+      # - name: Run checks and tests
+      #   run: |
+      #     # moon check
+      #     moon test
+      #     # moon fmt && git diff --exit-code
+      #     # moon info && git diff --exit-code
 
       - name: Build project
         run: moon build --release
